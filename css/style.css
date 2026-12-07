@@ -1,0 +1,104 @@
+html {
+    scroll-behavior: smooth;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --coffee-primary: #6f4e37;       /* Cokelat Kopi Klasik */
+    --coffee-dark: #3e2723;          /* Cokelat Tua Elegan */
+    --coffee-light: #f5ebe0;         /* Krem Lembut */
+    --coffee-hover: #5c3a21;         /* Cokelat Hover */
+}
+
+.text-coffee { color: var(--coffee-primary) !important; }
+.text-coffee-dark { color: var(--coffee-dark) !important; }
+.bg-coffee { background-color: var(--coffee-primary) !important; }
+.badge-coffee { background-color: var(--coffee-primary) !important; }
+
+.btn-coffee { 
+    background-color: var(--coffee-primary); 
+    color: white; 
+    border: none; 
+    transition: 0.3s;
+}
+.btn-coffee:hover { 
+    background-color: var(--coffee-hover); 
+    color: white; 
+}
+
+/* Latar belakang section menggunakan gambar bg-cafe.jfif */
+.bg-section-cafe {
+    background-image: url('../img/bg-cafe.jfif');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Transparan ringan tanpa lag dengan nuansa krem hangat */
+.glass-card, .glass-box {
+    background-color: rgba(245, 235, 224, 0.88) !important;
+    border: 1px solid rgba(111, 78, 55, 0.25);
+}
+
+.glass-caption {
+    background-color: rgba(245, 235, 224, 0.92) !important;
+}
+
+.cafe-navbar {
+    background-color: rgba(40, 25, 15, 0.95) !important;
+}
+
+.hero-section {
+    height: 100vh;
+    padding-top: 60px;
+}
+
+/* Garis pembatas estetik di bawah hero video dengan nuansa warna kopi */
+.hero-section::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, #6f4e37, #a47551, #d7ccc8, #6f4e37);
+    z-index: 3;
+    box-shadow: 0 0 15px rgba(111, 78, 55, 0.9);
+}
+
+.video-bg {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: 1;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(30, 15, 5, 0.65);
+    z-index: 1;
+}
+
+.coffee-card {
+    transition: transform 0.2s ease;
+}
+
+.coffee-card:hover {
+    transform: translateY(-4px);
+}
+
+.navbar-nav .nav-link.active {
+    color: #d7ccc8 !important;
+    font-weight: bold;
+    border-bottom: 2px solid #d7ccc8;
+}
